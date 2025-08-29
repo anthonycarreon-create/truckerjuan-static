@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Trucking Business Management System">
+    <meta name="author" content="hexbinario.com">
+    <title>TruckStar | Trucking Business Management System</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:400,500,600">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css" type="text/css">
+    <link rel="stylesheet" href="assets/font-awesome/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="manifest" href="/manifest.json" />
+    <script src="https://cdn.onesignal.com/sdks/OneSignalSDK.js" async=""></script>
+    <script>
+      var OneSignal = window.OneSignal || [];
+      OneSignal.push(function() {
+        OneSignal.init({
+          appId: "29e5c895-8706-489f-8d6d-854a5ca7fcbb",
+        });
+      });
+    </script>
+</head>
+<body data-spy="scroll" data-target=".navbar" class="has-loading-screen">
+    <div class="ts-page-wrapper" id="page-top">
+
+        <!--*********************************************************************************************************-->
+        <!--************ HERO ***************************************************************************************-->
+        <!--*********************************************************************************************************-->
+        <header id="ts-hero" class="ts-full-screen ts-separate-bg-element" data-mask-bottom-wn-color="#fff" data-bg-image-opacity=".8" data-bg-parallax="scroll" data-bg-parallax-speed="3">
+            <!--NAVIGATION ******************************************************************************************-->
+            <nav class="navbar navbar-expand-lg navbar-dark fixed-top ts-separate-bg-element" data-bg-color="#1d1d1d">
+                <div class="container">
+                    <a class="navbar-brand" href="#page-top">
+                        <img src="assets/img/truckstar-logo.png" alt="">
+                    </a>
+                    <!--end navbar-brand-->
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <!--end navbar-toggler-->
+                    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                        <div class="navbar-nav ml-auto">
+                            <a class="nav-item nav-link active ts-scroll" href="#page-top">Home <span class="sr-only">(current)</span></a>
+                            <a class="nav-item nav-link ts-scroll" href="#advanced-features">Features</a>
+                            <a class="nav-item nav-link ts-scroll" href="#pricing">Pricing</a>
+                            <a class="nav-item nav-link ts-scroll" href="#our-clients">More Screens</a>
+                            <a class="nav-item nav-link ts-scroll" href="#our-team">Brief History</a>
+                            <a class="nav-item nav-link ts-scroll" href="#form-contact">Contact</a>
+                            <a class="ts-scroll btn btn-outline-light btn-sm m-1 px-3 ts-width__auto" href="#">
+                                <i class="fas fa-sign-in-alt ts-opacity__80 pr-2"></i>
+                                Log In
+                            </a>
+                            <a class="ts-scroll btn btn-primary btn-sm m-1 px-3 ts-width__auto" href="#">Register</a>
+                        </div>
+                        <!--end navbar-nav-->
+                    </div>
+                    <!--end collapse-->
+                </div>
+                <!--end container-->
+            </nav>
+            <!--end navbar-->
+
+            <!--HERO CONTENT ****************************************************************************************-->
+            <div class="container align-self-center align-items-center">                
+                <h1>Managing Trucking Business made easier!</h1>
+                <div class="row">                    
+                    <div class="col-md-6 offset-md-3">
+                       <!--
+                        <form class="ts-form ts-form-email" action="https://labuyolab.com/tstrial/create-account" method="post">
+                            <div class="input-group">
+                                <input type="email" class="form-control" name="email_address" placeholder="Your Email" aria-label="Your Email" aria-describedby="addon" required maxlength="128">
+                                <div class="input-group-append">
+                                    <button class="btn btn-primary" type="submit">Sign-up</button>
+                                </div>
+                            </div>
+                            
+                        </form>
+                        
+                        <p>Confirmation email will be sent</p>
+                    -->
+                        <h1>Try it for FREE</h1>
+                    </div>
+                    <!--end col-md-6-->
+                </div>
+                <!--end row-->
+ 
+                <a href="#what-youll-get" class="btn btn-primary btn-lg ts-scroll">Learn More</a> 
+            </div>
+            <!--end container-->
+
+            <div class="ts-background" data-bg-color="#737373" data-bg-parallax="scroll" data-bg-parallax-speed="3">
+                <div class="owl-carousel ts-hero-slider ts-parallax-element" data-owl-loop="1" data-owl-fadeout="1">
+                    <div class="ts-background-image ts-opacity__70" data-bg-image="assets/img/bg-truck-1.jpg"></div>
+                    <div class="ts-background-image ts-opacity__80" data-bg-image="assets/img/bg-truck-2.jpg"></div>
+                    <div class="ts-background-image ts-opacity__80" data-bg-image="assets/img/bg-truck-3.jpg"></div>
+                </div>
+            </div>            
+        </header>
+        <!--end #hero-->
+
+        <!--*********************************************************************************************************-->
+        <!--************ CONTENT ************************************************************************************-->
+        <!--*********************************************************************************************************-->
+        <main id="ts-content">
+
+            <!--WHAT YOU'LL GET *************************************************************************************-->
+            <section id="what-youll-get" class="ts-block text-center pt-4">
+                <div class="container">
+                    <div class="ts-title">
+                        <h2>What You’ll Get</h2>
+                    </div>
+                    <!--end ts-title-->
+                    <div class="row">
+                     TruckStar is a cloud-base trucking business management system, 
+                     We make it simple and closer to really what is happening on the ground. What do we mean is, We made straight from business owner and operators perspective. 
+                     Simple and Intuitive and has a lot to offer. Aside from Vehicle Inventory, Spare Parts and Maintenance Monitoring, Driver and Crews Payrolls for trips made, Individual Customer Route and Rate as per truck type. Customer Billing and Collection. Booking and Dispatch Tracking and Flexible Trip charging per customer. Reports from List and Analytics thru Dashboard and Charts. Excel Exports are also available for flexiblity.
+                  
+                        
+                    </div>
+                    <div class="row">
+                        <div class="col-sm-6 col-md-4 col-xl-4">
+                            <figure data-animate="ts-fadeInUp">
+                                <figure class="icon mb-5 p-2">
+                                    <img src="assets/img/moneytor.png" alt="">
+                                    <div class="ts-svg" data-animate="ts-zoomInShort" data-bg-image="assets/svg/organic-shape-01.svg"></div>
+                                </figure>
+                                <h4>Monitor Your Activity</h4>
+                                <p>
+                                    TruckStar Automates and Simplify your daily tasks as a business owner.
+                                    From Booking of Vehicle or Units down to Collection of Payments are posted.
+                                    Vehicle Inventory, Spare Parts and Maintenance tracking for each trucks are recorded.
+
+                                </p>
+
+                            </figure>
+                        </div>
+                        <!--end col-xl-4-->
+                        <div class="col-sm-6 col-md-4 col-xl-4">
+                            <figure data-animate="ts-fadeInUp" data-delay="0.1s">
+                                <figure class="icon mb-5 p-2">
+                                    <img src="assets/img/analyze.png" alt="">
+                                    <div class="ts-svg" data-animate="ts-zoomInShort" data-bg-image="assets/svg/organic-shape-02.svg"></div>
+                                </figure>
+                                <h4>Analyze Your Results</h4>
+                                <p>
+                                Positive decision making always achievable with your data.
+                                TruckStar tells you which fleet is performing best and needs to go for rehabilation.
+                                Sales Performanace, Drivers Cash Advances, Loans and Payrolls mouse-clicks away.
+                                </p>
+                            </figure>
+                        </div>
+                        <!--end col-xl-4-->
+                        <div class="col-sm-6 offset-sm-4 col-md-4 offset-md-0 col-xl-4">
+                            <figure data-animate="ts-fadeInUp" data-delay="0.2s">
+                                <figure class="icon mb-5 p-2">
+                                    <img src="assets/img/best.png" alt="">
+                                    <div class="ts-svg" data-animate="ts-zoomInShort" data-bg-image="assets/svg/organic-shape-03.svg"></div>
+                                </figure>
+                                <h4>Get Better!</h4>
+                                <p>
+                                    We want you to focus more of your trucking business rather than your staff computer desktop issues.
+                                    You can always check and see your business performance anytime and anywhere.
+                                </p>
+                            </figure>
+                        </div>
+                        <!--end col-xl-4-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END HOW IT WORKS ************************************************************************************-->
+
+            <!--PARTNERS ********************************************************************************************-->
+            <section id="partners" class="ts-block pb-3" data-bg-color="#f6f6f6" data-mask-top-nw-color="#fff">
+                <!--container-->
+                <div class="container">
+                    <!--block of logos-->
+                    <div class="d-block d-md-flex justify-content-between align-items-center text-center ts-partners ">
+                        <a class="h5" href="#"> 
+                            <img class="ts-icons" src="assets/img/billing.png" alt="Billing and Collection">
+                            <p>Billing and Collection</p>
+                        </a>
+                        <a class="h5" href="#">
+                            <img class="ts-icons" src="assets/img/payroll.png" alt="Driver and Crews Payrolls">
+                            <p>Payroll</p>
+                        </a>
+                        <a class="h5" href="#">
+                            <img class="ts-icons" src="assets/img/maintenance.png" alt="Fleet Service Maintenance">
+                            <p>Service Maintenance</p>
+                        </a>
+                        <a class="h5" href="#">
+                            <img class="ts-icons" src="assets/img/car-parts.png" alt="Spare Parts Inventory">
+                            <p>Inventory</p>
+                        </a>
+                        <a class="h5" href="#">
+                            <img class="ts-icons" src="assets/img/financial.png" alt="Reports and Analytics">
+                            <p>Reports and Analytics</p>
+                        </a>
+                    </div>
+                    <!--end logos-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END PARTNERS ****************************************************************************************-->
+
+            <!--NUMBERS *********************************************************************************************-->
+            <section id="numbers" class="ts-block ts-background-is-dark ts-separate-bg-element" data-bg-image="assets/img/bg-table.jpg" data-bg-image-opacity=".5" data-bg-color="#2d2d2d" data-bg-parallax="scroll" data-bg-parallax-speed="3" data-mask-top-nw-color="#f6f6f6" data-mask-bottom-wn-color="#fff">
+                <div class="container">
+                    <div class="ts-promo-numbers">
+                        <div class="row">
+                            <div class="col-sm-4">
+                                <div class="ts-promo-number text-center">
+                                    <h2 data-animate="ts-zoomIn">Anytime</h2>
+                                    <h3 class="mb-0 ts-opacity__50">Service Availablity 99%</h3>
+                                    <span class="ts-promo-number-divider"></span>
+                                </div>
+                                <!--end ts-promo-number-->
+                            </div>
+                            <!--end col-sm-4-->
+                            <div class="col-sm-4">
+                                <div class="ts-promo-number text-center">
+                                    <h2 data-animate="ts-zoomIn" data-delay="0.2s">Accessible</h2>
+                                    <h3 class="mb-0 ts-opacity__50">Internet Browsers</h3>
+                                    <span class="ts-promo-number-divider"></span>
+                                </div>
+                                <!--end ts-promo-number-->
+                            </div>
+                            <!--end col-sm-4-->
+                            <div class="col-sm-4">
+                                <div class="ts-promo-number text-center">
+                                    <h2 data-animate="ts-zoomIn" data-delay="0.2s">Customize</h2>
+                                    <h3 class="mb-0 ts-opacity__50">Let us know, We are open!</h3>
+                                </div>
+                                <!--end ts-promo-number-->
+                            </div>
+                            <!--end col-sm-4-->
+                        </div>
+                        <!--end row-->
+                    </div>
+                    <!--end ts-promo-numbers-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END NUMBERS *****************************************************************************************-->
+
+            <!--ADVANCED FEATURES ***********************************************************************************-->
+            <section id="advanced-features" class="ts-block">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-5 col-xl-5" data-animate="ts-fadeInUp">
+                            <div class="ts-title">
+                                <h2>Features</h2>
+                            </div>
+                            <!--end ts-title-->
+                            <p>
+                                The Life and Blood of this business are the Daily Trips made of each vehicles. We really focus on this area, this were the live action happens.
+                                Whether you are operating just 3 units, you're management and data requirements has no big diffrence to the large numbers of trucks working.
+                                Here are the quick glimpse of this module.
+                            </p>
+                            <ul class="ts-list-colored-bullets">
+                                <li>Individual Route and Rate Setup for Customer </li>
+                                <li>Outlets and Drop-Off Points are captured</li>
+                                <li>Material-base Charging by Quantity or Volume</li>
+                                <li>Key Account, Outlets and Drop-Off Points are captured</li>
+                                <li>Driver and Helper's Rate varies on Customer Trip </li>
+                                <li>Demurrage and Other Charges captured</li>
+                                <li>Drivers Allowance, Trip Expenses also captured</li>
+                                <li>Detailed Statement of Billing </li>
+
+                            </ul>
+                        </div>
+                        <!--end col-xl-5-->
+                        <div class="col-md-7 col-xl-7 text-center" data-animate="ts-fadeInUp" data-delay="0.1s">
+                            <div class="px-3">
+                                <img src="assets/img/trips-detail.png" class="mw-100" alt="">
+                            </div>
+                            <div class="px-3">
+                                <img src="assets/img/trips.png" class="mw-100" alt="">
+                            </div>                            
+                        </div>
+                        <!--end col-xl-7-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END ADVANCED FEATURES *******************************************************************************-->
+
+            <!--RESPONSIVE ***********************************************************************************-->
+            <section id="responsive" class="ts-block">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-7 col-xl-7 text-center" data-animate="ts-fadeInUp" data-delay="0.1s">
+                            <div class="px-3 mb-4">
+                                <img src="assets/img/customer.png" class="mw-100" alt="">
+                            </div>
+                            <div class="px-3 mb-4">
+                                <img src="assets/img/dashboard.png" class="mw-100" alt="">
+                            </div> 
+                            <div class="px-3 mb-4">
+                                <img src="assets/img/driver.png" class="mw-100" alt="">
+                            </div>                            
+                        </div>
+                        <!--end col-xl-7-->
+                        <div class="col-md-5 col-xl-5" data-animate="ts-fadeInUp">
+                            <div class="ts-title">
+                                <h2>Secure, Intuitive and Responsive</h2>
+                            </div>
+                            <!--end ts-title-->
+                            <p>
+                                The system is hosted to one of the prominent and trusted Virtual Private Servers (VPS), where most of the mobile-apps and web-applications developers and  providers run also their systems. All your delegated or assigned users have their invidual accounts, password and system idles are also handles, lockscreens among others.
+                            </p>
+                            <p>
+                                We make sure the learning and familiarization of the will be really short.
+                                The language and terms that you are familiar with are utlized.
+                                Whether you are using your Tablet or Mobile Device, the system will adopt.
+                            </p>
+                            <h5>Here are some of the great things you mostly wanted</h5>
+                            <ul class="ts-list-colored-bullets">
+                                <li>Generate Financial Reports</li>
+                                <li>Generates Operational Expenses Report</li>
+                                <li>Generates Taxes Report</li>
+                                <li>Generates Truck Trip Perfomance Report</li>
+                                <li>Generate Driver and Crew Payrolls</li>
+                                <li>Manages Vehicle Amortization and Maintenance</li>
+                                <li>Procurement and Inventory Monitoring</li>
+                                <li>Generates Aging of Accounts of Customer</li>
+                            </ul>
+
+                        </div>
+                        <!--end col-xl-5-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END ADVANCED FEATURES *******************************************************************************-->
+
+            <!--PRICING *********************************************************************************************-->
+            <section id="pricing" class="ts-block ts-separate-bg-element" data-bg-image="assets/img/bg-hand-mobile.jpg" data-bg-color="#000" data-bg-image-opacity=".5" data-bg-parallax="scroll" data-bg-parallax-speed="3" data-mask-top-nw-color="#fff" data-mask-bottom-wn-color="#eaeaea">
+                <div class="container">
+                    <div class="ts-title text-center text-white">
+                        <h2>Affordable Prices</h2>
+                    </div>
+                    <!--end ts-title-->
+                    <div class="row no-gutters ts-cards-same-height">
+                        <!--Price Box-->
+                        <div class="col-sm-4 col-lg-4">
+                            <div class="card text-center ts-price-box" data-animate="ts-fadeInUp">
+                                <div class="card-header p-0">
+                                    <h5 class="mb-0 py-3 text-white" data-bg-color="#7a9b97">Starter</h5>
+                                    <div class="ts-title py-5 mb-0">
+                                        <h3 class="mb-0 font-weight-normal">1 to 5</h3>
+                                        <small class="ts-opacity__50">Trucks</small >
+                                    </div>
+                                </div>
+                                <!--end card-header-->
+                                <div class="card-body p-0">
+                                    <ul class="list-unstyled ts-list-divided">
+                                        <li>1,200.00 Php
+                                            <small class="ts-opacity__50">25 USD</small>
+                                            per month
+                                        </li>
+                                        <li>3 Users Only</li>
+                                        <li>5 Support Tickets
+                                            <small class="ts-opacity__50">per month</small>
+                                        </li>
+                                        <li><s class="ts-opacity__50">Excel Export</s></li>
+                                        <li><s class="ts-opacity__50">Employees Transactions</s></li>
+                                    </ul>
+                                    <!--end list-->
+                                </div>
+                                <!--end card-body-->
+                                <div class="card-footer bg-transparent pt-0 ts-border-none">
+                                    <a href="#page-top" class="btn btn-outline-dark ts-btn-border-muted">Get Started for FREE</a>
+                                </div>
+                            </div>
+                            <!--end card-->
+                        </div>
+                        <!--end price-box col-md-4-->
+
+                        <!--Price Box Promoted-->
+                        <div class="col-sm-4 col-lg-4">
+                            <div class="card text-center ts-price-box ts-price-box__promoted" data-animate="ts-fadeInUp" data-delay="0.1s">
+                                <div class="card-header p-0" data-bg-color="#ff6a6a">
+                                    <h5 class="mb-0 py-3 text-white" data-bg-color="#e55f5f">MID</h5>
+                                    <div class="ts-title text-white py-5 mb-0">
+                                        <h3 class="mb-0 font-weight-normal">
+                                            6 to 15
+                                        </h3>
+                                        <small class="ts-opacity__50">Trucks</small >
+                                    </div>
+                                </div>
+                                <!--end card-header-->
+                                <div class="card-body p-0">
+                                    <ul class="list-unstyled ts-list-divided">
+                                        <li>6,500.00 Php
+                                            <small class="ts-opacity__50">120 USD</small>
+                                            per month
+                                        </li>
+                                        <li>5 Users Only</li>
+                                        <li>15 Support Tickets
+                                            <small class="ts-opacity__50">per month</small>
+                                        </li>                                        
+                                        <li>500.00 Php Additional User
+                                        </li>
+                                        <li>1,500.00 Php Additional Truck</li>
+                                    </ul>
+                                    <!--end list-->
+                                </div>
+                                <!--end card-body-->
+                                <div class="card-footer bg-transparent pt-0 ts-border-none">
+                                    <a href="#page-top" class="btn btn-primary">Get Started for FREE</a>
+                                </div>
+                            </div>
+                            <!--end card-->
+                        </div>
+                        <!--end price-box col-md-4-->
+
+                        <!--Price Box-->
+                        <div class="col-sm-4 col-lg-4">
+                            <div class="card text-center ts-price-box" data-animate="ts-fadeInUp" data-delay="0.2s">
+                                <div class="card-header p-0">
+                                    <h5 class="mb-0 py-3 text-white" data-bg-color="#7a9b97">HIGH</h5>
+                                    <div class="ts-title py-5 mb-0">
+                                        <h3 class="mb-0 font-weight-normal">
+                                            16 and up
+                                        </h3>
+                                        <small class="ts-opacity__50">Trucks</small >
+                                    </div>
+                                </div>
+                                <!--end card-header-->
+                                <div class="card-body p-0">
+                                    <ul class="list-unstyled ts-list-divided">
+                                        <li>12,500.00 Php
+                                            <small class="ts-opacity__50">250 USD</small>
+                                            per month
+                                        </li>
+                                        <li>Unlimited Users</li>
+                                        <li>25 Support Tickets
+                                            <small class="ts-opacity__50">per month</small></li>
+                                        <li>Cloud Backup</li>
+                                    </ul>
+                                    <!--end list-->
+                                </div>
+                                <!--end card-body-->
+                                <div class="card-footer bg-transparent pt-0 ts-border-none">
+                                    <a href="#page-top" class="btn btn-outline-dark ts-btn-border-muted">Get Started for FREE</a>
+                                </div>
+                            </div>
+                            <!--end card-->
+                        </div>
+                        <!--end price-box col-md-4-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END PRICING *****************************************************************************************-->
+
+            <!--BUY NOW *********************************************************************************************-->
+            <section id="buy-now" class="ts-block text-center pt-4" data-bg-color="#eaeaea" data-mask-bottom-wn-color="#fff">
+                <div class="container">
+                    <div class="ts-title">
+                        <h2>I need a customized version Now!</h2>
+                        <h5>If you have a home-grown process and practices, Let us do it. </h5>
+                    </div>
+                    <!--end ts-title-->
+                    <a href="#" class="btn btn-primary">Contact Us Now</a>
+                </div>
+            </section>
+            <!--END BUY NOW *****************************************************************************************-->
+
+            <section id="our-clients" class="ts-block text-center py-4">
+                <div class="container">
+                    <div class="ts-title">
+                        <h2>Sample Reports</h2>
+                    </div>
+                    <!--end ts-title-->
+                    <div class="row">
+                        <div class="col-md-8 offset-md-2">
+                            <div class="owl-carousel ts-carousel-blockquote" data-owl-dots="1" data-animate="ts-zoomInShort">
+                                <blockquote class="blockquote">
+                                    <!--person image-->
+                                    <div data-bg-image="assets/img/truck-perf-summ.png"></div>
+                                    <!--end person image-->
+                                    <!--cite-->
+                                    <div class="px-3 mb-4">
+                                        <img src="assets/img/truck-perf-summ.png" class="mw-100" alt="">
+                                    </div> 
+                                    <!--end cite-->
+                                    <!--person name-->
+                                    <footer class="blockquote-footer">
+                                        <h4>Truck Performance Summary</h4>
+                                        <h6>Periodic, PDF Format</h6>
+                                    </footer>
+                                    <!--end person name-->
+                                </blockquote>
+                                <!--end blockquote-->
+                                <blockquote class="blockquote">
+                                    <!--person image-->
+                                  
+                                    <!--end person image-->
+                                    <!--cite-->
+                                    <div class="px-3 mb-4">
+                                        <img src="assets/img/income-expenses-summ.png" class="mw-100" alt="">
+                                    </div> 
+                                    <!--end cite-->
+                                    <!--person name-->
+                                    <footer class="blockquote-footer">
+                                        <h4>Income & Expenses Summary</h4>
+                                        <h6>Periodic, PDF Format</h6>
+                                    </footer>
+                                    <!--end person name-->
+                                </blockquote>
+                                <!--end blockquote-->
+                                <blockquote class="blockquote">
+                                    <!--person image-->
+                                  
+                                    <!--end person image-->
+                                    <!--cite-->
+                                    <div class="px-3 mb-4">
+                                        <img src="assets/img/billing-special.png" class="mw-100" alt="">
+                                    </div> 
+                                    <!--end cite-->
+                                    <!--person name-->
+                                    <footer class="blockquote-footer">
+                                        <h4>Billing Statement</h4>
+                                        <h6>Periodic, PDF Format</h6>
+                                    </footer>
+                                    <!--end person name-->
+                                </blockquote>
+                                <!--end blockquote-->
+                                <blockquote class="blockquote">
+                                    <!--person image-->
+                                  
+                                    <!--end person image-->
+                                    <!--cite-->
+                                    <div class="px-3 mb-4">
+                                        <img src="assets/img/billing-by-km.png" class="mw-100" alt="">
+                                    </div> 
+                                    <!--end cite-->
+                                    <!--person name-->
+                                    <footer class="blockquote-footer">
+                                        <h4>Billing Statement</h4>
+                                        <h6>Periodic, PDF Format</h6>
+                                    </footer>
+                                    <!--end person name-->
+                                </blockquote>
+                                <!--end blockquote-->
+                                <blockquote class="blockquote">
+                                    <!--person image-->
+                                  
+                                    <!--end person image-->
+                                    <!--cite-->
+                                    <div class="px-3 mb-4">
+                                        <img src="assets/img/aging-account.png" class="mw-100" alt="">
+                                    </div> 
+                                    <!--end cite-->
+                                    <!--person name-->
+                                    <footer class="blockquote-footer">
+                                        <h4>Aging of Account</h4>
+                                        <h6>Periodic, PDF Format</h6>
+                                    </footer>
+                                    <!--end person name-->
+                                </blockquote>
+                                <!--end blockquote-->                                                                       
+                                <blockquote class="blockquote">
+                                    <!--person image-->
+                                  
+                                    <!--end person image-->
+                                    <!--cite-->
+                                    <div class="px-3 mb-4">
+                                        <img src="assets/img/payroll-regs.png" class="mw-100" alt="">
+                                    </div> 
+                                    <!--end cite-->
+                                    <!--person name-->
+                                    <footer class="blockquote-footer">
+                                        <h4>Payroll Register</h4>
+                                        <h6>Periodic, Excel Format</h6>
+                                    </footer>
+                                    <!--end person name-->
+                                </blockquote>
+                                <!--end blockquote-->                                                             
+                            </div>
+                            <!--end ts-carousel-blockquote-->
+                        </div>
+                        <!--end col-md-8-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--end #our-clients.ts-block-->
+ 
+
+
+ 
+
+            <!--OUR TEAM ********************************************************************************************-->
+            <section id="our-team" class="ts-block text-center">
+                <div class="container">
+                    <div class="ts-title">
+                        <h2>Brief History</h2>
+                    </div>
+                    <!--end ts-title-->
+                    <div class="row" style="display: none;">
+                        <div class="col-md-4">
+                            <div class="ts-element d-inline-block mb-4" data-animate="ts-fadeInLeft">
+                                <a href="#" class="ts-circle__md position-absolute ts-right__0 ts-top__0" data-bg-color="#ff6a6a">
+                                    <div class="text-white ts-h2">
+                                        <i class="far fa-envelope"></i>
+                                    </div>
+                                </a>
+                                <!--end small circle-->
+                                <div class="ts-circle__xxl ts-shadow__md mb-4" data-bg-image="assets/img/person-01.jpg"></div>
+                                <!--end image circle-->
+                                <h4 class="my-2">Jane Doe</h4>
+                                <h5 class="ts-opacity__50">Company CEO</h5>
+                            </div>
+                            <!--end ts-element-->
+                        </div>
+                        <!--end col-md-4-->
+                        <div class="col-md-4">
+                            <div class="ts-element d-inline-block mb-4" data-animate="ts-fadeInLeft" data-delay=".1s">
+                                <a href="#" class="ts-circle__md position-absolute ts-right__0 ts-top__0" data-bg-color="#ff6a6a">
+                                    <div class="text-white ts-h2">
+                                        <i class="far fa-envelope"></i>
+                                    </div>
+                                </a>
+                                <!--end small circle-->
+                                <div class="ts-circle__xxl ts-shadow__md mb-4" data-bg-image="assets/img/person-02.jpg"></div>
+                                <!--end image circle-->
+                                <h4 class="my-2">Peter Daniels</h4>
+                                <h5 class="ts-opacity__50">Marketing</h5>
+                            </div>
+                            <!--end ts-element-->
+                        </div>
+                        <!--end col-md-4-->
+                        <div class="col-md-4">
+                            <div class="ts-element d-inline-block mb-4" data-animate="ts-fadeInLeft" data-delay=".2s">
+                                <a href="#" class="ts-circle__md position-absolute ts-right__0 ts-top__0" data-bg-color="#ff6a6a">
+                                    <div class="text-white ts-h2">
+                                        <i class="far fa-envelope"></i>
+                                    </div>
+                                </a>
+                                <!--end small circle-->
+                                <div class="ts-circle__xxl ts-shadow__md mb-4" data-bg-image="assets/img/person-03.jpg"></div>
+                                <!--end image circle-->
+                                <h4 class="my-2">Suzane Smith</h4>
+                                <h5 class="ts-opacity__50">Support Team</h5>
+                            </div>
+                            <!--end ts-element-->
+                        </div>
+                        <!--end col-md-4-->
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+            <!--END OUR TEAM ****************************************************************************************-->
+
+        </main>
+        <!--end #content-->
+
+        <!--*********************************************************************************************************-->
+        <!--************ FOOTER *************************************************************************************-->
+        <!--*********************************************************************************************************-->
+        <footer id="ts-footer">
+
+            
+            <section id="contact" class="ts-block ts-background-is-dark ts-separate-bg-element" data-bg-image="assets/img/bg-desk.jpg" data-bg-image-opacity=".1" data-bg-color="#1f1f1f" data-mask-bottom-wn-color="#000">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <h3>Contact Us</h3>
+                            <address>
+                                <figure>
+                                    Makati City <br>
+                                    Philippines
+                                </figure>
+                                <br>
+                                <figure>
+                                    <div class="font-weight-bold">Email:</div>
+                                    <a href="#">truckstar.ph@gmail.com</a>
+                                </figure>
+                                <figure>
+                                    <div class="font-weight-bold">Phone:</div>
+                                    +63 2-882-5441
+                                </figure>
+                                <div class="font-weight-bold">Viber:</div>
+                                +63 919-839-4936
+                            </address>
+                            <!--end address-->
+                        </div>
+                        <!--end col-md-4-->
+                        <div class="col-md-8">
+                            <h3>Contact Form</h3>
+                            <form id="form-contact" method="post" class="clearfix ts-form ts-form-email ts-inputs__transparent" data-php-path="assets/php/email.php">
+                                <div class="row">
+                                    <div class="col-md-6 col-sm-6">
+                                        <div class="form-group">
+                                            <label for="form-contact-name">Your Name *</label>
+                                            <input type="text" class="form-control" id="form-contact-name" name="name" placeholder="Your Name" required>
+                                        </div>
+                                        <!--end form-group -->
+                                    </div>
+                                    <!--end col-md-6 col-sm-6 -->
+                                    <div class="col-md-6 col-sm-6">
+                                        <div class="form-group">
+                                            <label for="form-contact-email">Your Email *</label>
+                                            <input type="email" class="form-control" id="form-contact-email" name="email" placeholder="Your Email" required>
+                                        </div>
+                                        <!--end form-group -->
+                                    </div>
+                                    <!--end col-md-6 col-sm-6 -->
+                                </div>
+                                <!--end row -->
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <div class="form-group">
+                                            <label for="form-contact-message">Your Message *</label>
+                                            <textarea class="form-control" id="form-contact-message" rows="5" name="message" placeholder="Your Message" required></textarea>
+                                        </div>
+                                        <!--end form-group -->
+                                    </div>
+                                    <!--end col-md-12 -->
+                                </div>
+                                <!--end row -->
+                                <div class="form-group clearfix">
+                                    <button type="submit" class="btn btn-primary float-right" id="form-contact-submit">Send a Message</button>
+                                </div>
+                                <!--end form-group -->
+                                <div class="form-contact-status"></div>
+                            </form>
+                            <!--end form-contact -->
+                        </div>
+                    </div>
+                    <!--end row-->
+                </div>
+                <!--end container-->
+            </section>
+
+            <div class="text-center text-white pb-5" data-bg-color="#000">
+                <small>© 2018 HexBinario, All Rights Reserved</small>
+            </div>
+        </footer>
+        <!--end #footer-->
+    </div>
+    <!--end page-->
+
+    <script>
+        if( document.getElementsByClassName("ts-full-screen").length ) {
+            document.getElementsByClassName("ts-full-screen")[0].style.height = window.innerHeight + "px";
+        }
+    </script>
+	<script src="assets/js/jquery-3.3.1.min.js"></script>
+	<script src="assets/js/popper.min.js"></script>
+	<script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    
+	<script src="assets/js/isInViewport.jquery.js"></script>
+	<script src="assets/js/jquery.magnific-popup.min.js"></script>
+	<script src="assets/js/owl.carousel.min.js"></script>
+	<script src="assets/js/scrolla.jquery.min.js"></script>
+	<script src="assets/js/jquery.validate.min.js"></script>
+	<script src="assets/js/jquery-validate.bootstrap-tooltip.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+
+
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/5876f1606f070d1ee1c158d7/default';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+</html>
